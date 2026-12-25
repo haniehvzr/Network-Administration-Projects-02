@@ -1,0 +1,33 @@
+BIND DNS Server Configuration
+
+1. named.conf.local
+
+This file defines the DNS zone configuration.
+
+- zone: Specifies the domain name (example.local).
+- type master: Defines this server as the primary DNS server.
+- file: Specifies the location of the zone file.
+
+2. db.example.local
+
+This file contains DNS records for example.local.
+
+- SOA Record: Contains administrative information about the DNS zone.
+- NS Record: Specifies the authoritative name server (ns1.example.local).
+- A Record: Maps hostnames to IPv4 addresses.
+- MX Record: Specifies the mail server for the domain.
+
+3. DNS Records
+
+- www.example.local -> 192.168.1.10
+- ns1.example.local -> 192.168.1.10
+- mail.example.local -> 192.168.1.20
+- ftp.example.local -> 192.168.1.30
+- Mail Server: mail.example.local
+- Name Server: ns1.example.local
+
+4. Important Notes
+
+- The domain used in this configuration is example.local.
+- These are sample private IP addresses.
+- No BIND installation or server configuration is required because this is a theoretical assignment.

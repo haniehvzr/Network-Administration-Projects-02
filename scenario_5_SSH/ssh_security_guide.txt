@@ -1,0 +1,64 @@
+SSH Security Hardening Guide
+
+1. SSH Security Settings
+
+The following settings improve SSH server security:
+
+- PermitRootLogin no:
+  Prevents direct login using the root account.
+
+- PasswordAuthentication no:
+  Disables password-based authentication.
+
+- PubkeyAuthentication yes:
+  Enables SSH key-based authentication.
+
+- Port 2222:
+  Changes the default SSH port from 22 to 2222.
+
+- MaxAuthTries 3:
+  Limits authentication attempts to three tries.
+
+- PermitEmptyPasswords no:
+  Prevents login with empty passwords.
+
+- X11Forwarding no:
+  Disables X11 forwarding.
+
+2. Why Disable Password Authentication?
+
+Password authentication can be targeted by brute-force attacks.
+
+SSH keys provide stronger authentication because the private key is required to prove the user's identity.
+
+Disabling password authentication reduces the risk of password guessing attacks.
+
+3. Why Disable Root Login?
+
+The root account has full administrative privileges.
+
+If an attacker gains access to this account, they can control the entire server.
+
+Disabling direct root login reduces security risks.
+
+Administrators can log in using a normal user account and use sudo when administrative privileges are needed.
+
+4. Monitoring Failed Login Attempts
+
+Failed SSH login attempts can be monitored using system logs.
+
+Command:
+
+grep "Failed password" /var/log/auth.log
+
+This command searches the authentication log for failed password attempts.
+
+To monitor new log entries continuously:
+
+tail -f /var/log/auth.log
+
+These commands help administrators identify suspicious login activity.
+
+Conclusion:
+
+SSH security hardening protects remote servers by using key-based authentication, disabling root login, limiting authentication attempts and monitoring failed login attempts.

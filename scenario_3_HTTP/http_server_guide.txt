@@ -1,0 +1,190 @@
+# Nginx Configuration Guide
+
+## 1. Introduction
+
+Nginx is a web server used to serve websites and manage HTTP requests.
+
+In this exercise, we configure Nginx to serve a static website using a virtual host and custom error pages.
+
+## 2. Install Nginx
+
+Update the package list:
+
+```bash
+sudo apt update
+```
+
+Install Nginx:
+
+```bash
+sudo apt install nginx
+```
+
+Check Nginx status:
+
+```bash
+sudo systemctl status nginx
+```
+
+## 3. Create Website Directory
+
+Create the website directory:
+
+```bash
+sudo mkdir -p /var/www/myapp
+```
+
+Create the main HTML page:
+
+```bash
+sudo nano /var/www/myapp/index.html
+```
+
+Example content:
+
+```html
+<h1>Welcome to MyApp</h1>
+<p>My first Nginx website.</p>
+```
+
+Create the custom error pages:
+
+```bash
+sudo nano /var/www/myapp/404.html
+```
+
+```html
+<h1>404 - Page Not Found</h1>
+```
+
+Create the server error page:
+
+```bash
+sudo nano /var/www/myapp/50x.html
+```
+
+```html
+<h1>Server Error</h1>
+```
+
+## 4. Configure Virtual Host
+
+Create the Nginx configuration file:
+
+```bash
+sudo nano /etc/nginx/sites-available/myapp
+```
+
+Copy the content of nginx_config.conf into this file.
+
+The configuration includes:
+
+- listen 80: Listens for HTTP requests on port 80.
+- server_name myapp.local: Sets the website domain.
+- root /var/www/myapp: Sets the website directory.
+- index index.html: Sets the default page.
+- error_page: Defines custom error pages.
+
+## 5. Enable the Website
+
+Create a symbolic link:
+
+```bash
+sudo ln -s /etc/nginx/sites-available/myapp /etc/nginx/sites-enabled/
+```
+
+## 6. Configure Local Domain
+
+Open the hosts file:
+
+```bash
+sudo nano /etc/hosts
+```
+
+Add this line:
+
+```text
+127.0.0.1 myapp.local
+```
+
+This allows the system to recognize myapp.local as a local domain.
+
+## 7. Test Nginx Configuration
+
+Check the configuration for errors:
+
+```bash
+sudo nginx -t
+```
+
+If the configuration is correct, Nginx will show:
+
+syntax is ok
+
+test is successful
+
+## 8. Start and Reload Nginx
+
+Start Nginx:
+
+```bash
+sudo systemctl start nginx
+```
+
+Enable Nginx at system startup:
+
+```bash
+sudo systemctl enable nginx
+```
+
+Reload the configuration:
+
+```bash
+sudo systemctl reload nginx
+```
+
+## 9. Test the Website
+
+Open a browser and visit:
+
+http://myapp.local
+
+The main page should be displayed.
+
+To test the 404 error page, visit:
+
+http://myapp.local/test
+
+Nginx should display the custom 404 page.
+
+## 10. Useful Commands
+
+Check Nginx status:
+
+```bash
+sudo systemctl status nginx
+```
+
+Stop Nginx:
+
+```bash
+sudo systemctl stop nginx
+```
+
+Restart Nginx:
+
+```bash
+sudo systemctl restart nginx
+```
+
+Test configuration:
+
+```bash
+sudo nginx -t
+```
+
+## 11. Conclusion
+
+In this exercise, we installed and configured Nginx to serve a static website.
+
+We also configured a virtual host for myapp.local and created custom error pages for HTTP errors.

@@ -1,0 +1,86 @@
+SSH Key-Based Authentication Guide
+
+1. Generating SSH Key Pair
+
+Command:
+
+ssh-keygen -t rsa -b 2048 -f ~/.ssh/mykey -N ""
+
+This command generates an RSA 2048-bit SSH key pair.
+
+Two files are created:
+
+- ~/.ssh/mykey: Private Key
+- ~/.ssh/mykey.pub: Public Key
+
+2. Public Key Format
+
+Command:
+
+cat ~/.ssh/mykey.pub
+
+The public key is stored in a single line and starts with ssh-rsa.
+
+Example output:
+
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDwDN0jbnlZf0MoIK9nee1BnU4Vm/IG1XwRcY4zFMapnRi3wSn2kiO/Tkq88psfo3XjydZowK4jAJlNemKyruJ5sj6KY1gJQy7NF3SAt3+/aYEDL84qGf0NDQrYu9vG0SI5FU0MNtnsVEsFgKVsM1E1ZSiR7gTZbfcW+v9d39i4Y8IyF0HBSrolgOj3sjgDLpvw3W18sCujoop+ZCGLrTTfH3Jo/H1prqgyxGZu8McM9H9nSaGMMyMtC6Zca5JYD9p2yQ8x3qjwCLAJNNulaN02arvESBU0HRjvekmNtAKO3wOBpqVPvC053G9SrBfDtmDrcWTqxuIJ/RUvCpWz8jVN hawni@vzr
+
+3. Passwordless Authentication
+
+SSH Key-Based Authentication allows users to connect to a remote server without entering their account password every time.
+
+Steps:
+
+1. Generate a public and private key pair.
+2. Copy the public key to the remote server using ssh-copy-id.
+3. The server stores the public key in the authorized_keys file.
+4. During connection, the SSH client uses the private key to prove its identity.
+5. The server verifies the authentication using the stored public key.
+
+Command to copy the public key:
+
+ssh-copy-id -i ~/.ssh/mykey.pub user@server
+
+Example connection:
+
+ssh -i ~/.ssh/mykey user@192.168.1.10
+
+4. SSH Config File (~/.ssh/config)
+
+The SSH config file stores connection parameters so you do not need to type
+the full command every time.
+
+Command to edit/create the config file:
+
+nano ~/.ssh/config
+
+Example configuration:
+
+Host myserver
+    HostName 192.168.1.10
+    User admin
+    IdentityFile ~/.ssh/mykey
+    Port 22
+
+Explanation of each option:
+
+- Host myserver        : a nickname for the connection
+- HostName 192.168.1.10: the actual server IP or hostname
+- User admin           : the remote username
+- IdentityFile         : path to the private key
+- Port 22              : SSH port (change to 2222 if hardened)
+
+After this configuration, you can simply run:
+
+ssh myserver
+
+instead of:
+
+ssh -i ~/.ssh/mykey admin@192.168.1.10
+
+5. Security Notes
+
+- Never share the private key.
+- The public key can be shared with the remote server.
+- Private keys should be protected from unauthorized access.
+- Use chmod 600 ~/.ssh/mykey to restrict private key permissions.

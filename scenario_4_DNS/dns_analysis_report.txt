@@ -1,0 +1,12 @@
+DNS Analysis Report
+Date: Fri Dec 25 09:07:51 PM +0330 2026
+
+Domain               IP Addresses (TTL)                                 DNS Server           Response Time   Name Servers                                                
+------------------------------------------------------------------------------------------------------------------------------------------------
+google.com           142.250.186.238 (TTL: 123s)                        127.0.0.53           7 msec          ns3.google.com.,ns2.google.com.,ns1.google.com.,ns4.google.com.
+github.com           140.82.121.4 (TTL: 20s)                            127.0.0.53           4 msec          dns1.p08.nsone.net.,dns2.p08.nsone.net.,dns3.p08.nsone.net.,dns4.p08.nsone.net.,ns-1283.awsdns-32.org.,ns-1707.awsdns-21.co.uk.,ns-421.awsdns-52.com.,ns-520.awsdns-01.net.
+stackoverflow.com    198.252.206.1 (TTL: 96s)                           127.0.0.53           22 msec         damian.ns.cloudflare.com.,sureena.ns.cloudflare.com.        
+linkedin.com         130.211.32.14 (TTL: 59s)                           127.0.0.53           4 msec          dns3.p09.nsone.net.,ns3-42.azure-dns.org.,dns1.p09.nsone.net.,dns4.p09.nsone.net.,dns2.p09.nsone.net.,ns2-42.azure-dns.net.,ns1-42.azure-dns.com.,ns4-42.azure-dns.info.
+
+Note: TTL values are from the local resolver cache and may be low.
+DNS analysis completed.

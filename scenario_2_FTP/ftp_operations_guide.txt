@@ -1,0 +1,91 @@
+FTP Operations Guide
+====================
+
+1. Connect to FTP Server
+------------------------
+Server: ftp.ubuntu.com
+
+Command:
+ftp ftp.ubuntu.com
+
+Login information:
+
+Username: anonymous
+Password: Leave empty (press Enter)
+
+2. List Remote Files
+--------------------
+Command:
+
+ls
+
+Description:
+Displays the files and directories on the FTP server.
+
+3. Download a File
+------------------
+Command:
+
+get filename
+
+Description:
+Downloads a file from the FTP server to the local directory.
+
+4. Upload a File
+----------------
+Command:
+
+put filename
+
+Description:
+Uploads a local file to the FTP server.
+
+Note:
+ftp.ubuntu.com allows anonymous access only.
+Anonymous uploads are not permitted.
+
+5. Exit FTP
+-----------
+Command:
+
+bye
+
+Description:
+Closes the FTP connection.
+
+6. Run the Script
+-----------------
+Make the script executable:
+
+chmod +x ftp_operations.sh
+
+Run:
+
+./ftp_operations.sh
+
+7. Download Using wget
+----------------------
+Command:
+
+wget ftp://ftp.ubuntu.com/path/to/file
+
+Description:
+Downloads a file from an FTP server using wget.
+
+Replace path/to/file with the actual file path.
+
+8. Download Using curl
+----------------------
+Command:
+
+curl -u anonymous: -O ftp://ftp.ubuntu.com/path/to/file
+
+Description:
+Downloads a file using curl with anonymous authentication.
+
+Options:
+-u : Specifies username and password.
+-O : Saves the file using its original filename.
+
+Username: anonymous
+Password: Empty

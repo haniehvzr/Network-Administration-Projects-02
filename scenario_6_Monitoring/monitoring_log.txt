@@ -1,0 +1,288 @@
+----------------------------------------
+Date: Thu Dec 24 08:02:02 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 6
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:08 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 2 KB/s
+Upload: 0 KB/s
+Active Connections: 6
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:13 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 6
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:18 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 6
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:23 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 6
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:28 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 5
+Top Traffic Connections:
+----------------------------------------
+Date: Thu Dec 24 08:02:33 PM +0330 2026
+Interface: wlx90de8025a913
+----------------------------------------
+Date: Thu Dec 24 09:38:18 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 10
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       320b       160b       160b        80B
+     172.64.148.235                           <=       512b       256b       256b       128B
+----------------------------------------
+Date: Thu Dec 24 09:38:30 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 4 KB/s
+Active Connections: 10
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       780b       780b       780b       195B
+     172.64.148.235                           <=       804b       804b       804b       201B
+----------------------------------------
+Date: Thu Dec 24 09:38:41 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 10
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>         0b     27.1Kb     27.1Kb     13.6KB
+     40.79.141.156                            <=         0b       922b       922b       461B
+----------------------------------------
+Date: Thu Dec 24 09:38:53 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 2 KB/s
+Active Connections: 9
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>     44.2Kb     29.6Kb     29.6Kb     22.2KB
+     104.18.32.47                             <=         0b     9.61Kb     9.61Kb     7.21KB
+----------------------------------------
+Date: Thu Dec 24 09:39:04 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 11 KB/s
+Upload: 1 KB/s
+Active Connections: 12
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>         0b     8.38Kb     8.38Kb     4.19KB
+     150.171.109.162                          <=         0b     90.9Kb     90.9Kb     45.4KB
+----------------------------------------
+Date: Thu Dec 24 09:39:14 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 12
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>     41.3Kb     13.8Kb     13.8Kb     10.3KB
+     104.18.32.47                             <=     3.77Kb     1.26Kb     1.26Kb       965B
+----------------------------------------
+Date: Thu Dec 24 09:39:26 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 13
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.255                            =>         0b         0b         0b         0B
+     192.168.1.9                              <=       312b       416b       416b       312B
+----------------------------------------
+Date: Thu Dec 24 09:39:38 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 12
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>         0b     20.6Kb     20.6Kb     10.3KB
+     104.18.32.47                             <=         0b     1.92Kb     1.92Kb       982B
+----------------------------------------
+Date: Thu Dec 24 09:39:48 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 12
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       320b       160b       160b        80B
+     20.150.244.245                           <=       512b       256b       256b       128B
+----------------------------------------
+Date: Thu Dec 24 09:39:59 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 11
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       320b       160b       160b        80B
+     172.64.148.235                           <=       512b       256b       256b       128B
+----------------------------------------
+Date: Thu Dec 24 09:40:09 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 0 KB/s
+Active Connections: 11
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       320b       320b       320b        80B
+     20.150.244.245                           <=       512b       512b       512b       128B
+----------------------------------------
+Date: Thu Dec 24 09:40:20 PM +0330 2026
+Interface: wlx90de8025a913
+Download: 0 KB/s
+Upload: 4 KB/s
+Active Connections: 11
+Top Traffic Connections:
+Listening on wlx90de8025a913
+   # Host name (port/service if enabled)            last 2s   last 10s   last 40s cumulative
+--------------------------------------------------------------------------------------------
+   1 192.168.1.10                             =>       528b       528b       528b       132B
+     172.64.148.235                           <=       512b       512b       512b       128B
+----------------------------------------
+Date: Thu Dec 24 09:40:31 PM +0330 2026
+Interface: wlx90de8025a913
+----------------------------------------
+Date: Fri Dec 25 09:06:31 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+Download: 2 KB/s
+Upload: 1 KB/s
+Active Connections: 14
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:06:35 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+Download: 2 KB/s
+Upload: 1 KB/s
+Active Connections: 12
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:06:39 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+Download: 2 KB/s
+Upload: 2 KB/s
+Active Connections: 12
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:06:43 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+Download: 2 KB/s
+Upload: 1 KB/s
+Active Connections: 12
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:06:47 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+Download: 1 KB/s
+Upload: 4 KB/s
+Active Connections: 12
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:06:51 PM +0330 2026
+Interface: wlx90de8025a913
+(iftop not available or sudo requires password)
+----------------------------------------
+Date: Fri Dec 25 09:59:25 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+   1 192.168.1.10                             =>     9.39Kb     9.39Kb     9.39Kb     2.35KB
+   2 192.168.1.10                             =>       640b       640b       640b       160B
+Download: 3 KB/s
+Upload: 5 KB/s
+Active Connections: 13
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:59:31 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+   1 192.168.1.10                             =>     18.7Kb     18.7Kb     18.7Kb     4.68KB
+Download: 3 KB/s
+Upload: 6 KB/s
+Active Connections: 13
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:59:37 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+   1 192.168.1.10                             =>     27.0Kb     27.0Kb     27.0Kb     6.74KB
+Download: 4 KB/s
+Upload: 3 KB/s
+Active Connections: 13
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:59:43 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+   1 192.168.1.10                             =>     26.7Kb     26.7Kb     26.7Kb     6.68KB
+   2 192.168.1.10                             =>     19.0Kb     19.0Kb     19.0Kb     4.76KB
+   3 192.168.1.10                             =>       320b       320b       320b        80B
+Download: 2 KB/s
+Upload: 10 KB/s
+Active Connections: 13
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:59:49 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+Download: 3 KB/s
+Upload: 12 KB/s
+Active Connections: 13
+Top Traffic Connections:
+----------------------------------------
+Date: Fri Dec 25 09:59:55 PM +0330 2026
+Interface: wlx90de8025a913
+Top 5 IP Traffic:
+   1 192.168.1.10                             =>     24.7Kb     24.7Kb     24.7Kb     6.18KB

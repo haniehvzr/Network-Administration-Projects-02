@@ -1,0 +1,141 @@
+HTTP METHODS AND API TESTING REPORT
+============================================
+
+1. GET METHOD TEST
+--------------------------------------------
+HTTP/2 200 
+date: Fri, 25 Dec 2026 18:30:13 GMT
+content-type: application/json; charset=utf-8
+content-length: 292
+access-control-allow-credentials: true
+cache-control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1790812826
+age: 7752
+accept-ranges: bytes
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KIU0mGFOMeDsgCOMjEftf4Nt6yDBHuU3mp0wrYfQ48kk%2BninxxVrYFzEY%2BKfHXbmHTexzd0b5DwiWM%2FHOhsQWtzsvp07JeViaCJ7%2B5wA42ceATePgBQFtYzyU87wtucfDP4oSvt6RKJzGKj117pp"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f9ea6e59a1d22f-FRA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+2. POST METHOD TEST
+--------------------------------------------
+HTTP/2 201 
+date: Fri, 25 Dec 2026 18:30:14 GMT
+content-type: application/json; charset=utf-8
+content-length: 70
+location: https://jsonplaceholder.typicode.com/posts/101
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+cache-control: no-cache
+etag: W/"46-BiYpJdUwNFu4QDLKEYc8iWindrU"
+expires: -1
+pragma: no-cache
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599993
+x-ratelimit-reset: 1798223948
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WzYAPV8TyffVjARf1HyPgT5xwGdgzHu22ltxOvoGw4aQU7XabKXyx7ziRJr9Iw8iFcBjii%2Br3gCos7nH41wLwyAJ4P5xzlu%2Ft6L%2FlrKQnjvlrfXx7%2BAKT32x19%2B0kBWAB2YPFfakvW1Hv6BmYo%2Fc"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f9ea75de19d36d-FRA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "title": "test",
+  "body": "content",
+  "userId": 1,
+  "id": 101
+}
+
+3. PUT METHOD TEST
+--------------------------------------------
+HTTP/2 200 
+date: Fri, 25 Dec 2026 18:30:15 GMT
+content-type: application/json; charset=utf-8
+content-length: 75
+access-control-allow-credentials: true
+cache-control: no-cache
+etag: W/"4b-pcapXlGo1MyyDfZvL4mPMsdTOlM"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599992
+x-ratelimit-reset: 1798223948
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lAVnmnloIg4lUBG343psXkphAPYv2QbgiwFpQ%2BwqYGlxrsC%2FDLnn9srDoa%2F%2Fg%2Bb4UEZjBxDIAP5Dv0TeiySEJle3wnu0fiddt6bi26AZ1G%2F0AaNSBK1RU7MpvR6T%2FFXj%2B29%2Fr9jJUF1CbhX0ZGPj"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f9ea7888645a3c-SOF
+alt-svc: h3=":443"; ma=86400
+
+{
+  "title": "updated",
+  "body": "new content",
+  "userId": 1,
+  "id": 1
+}
+
+4. DELETE METHOD TEST
+--------------------------------------------
+HTTP/2 200 
+date: Fri, 25 Dec 2026 18:30:16 GMT
+content-type: application/json; charset=utf-8
+content-length: 2
+access-control-allow-credentials: true
+cache-control: no-cache
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599991
+x-ratelimit-reset: 1798223948
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5t1Vz2XELggVleclJC4%2B36kQnmUZUqEQ9IUS6skP9kvRSb1Imt9NFndW6zfsW7Zvwk3CfaVNjdMXP42paHZs2FqeRpZHanGlc31a4pgamllnDhCUQinASeejcDn65EhiZ1MEoxzhcsWYMgAx6c5Y"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f9ea7fe8a8ef75-SOF
+alt-svc: h3=":443"; ma=86400
+
+{}
+
+5. HTTP RESPONSE STATUS CODES
+--------------------------------------------
+GET Status Code: 200
+POST Status Code: 201
+PUT Status Code: 200
+DELETE Status Code: 200
+404 Status Code: 404
+500 Status Code: 500
+
+6. HTTP RESPONSE HEADERS
+--------------------------------------------
+Response headers are displayed in the output of each request above.
+
+============================================
+TESTING COMPLETED

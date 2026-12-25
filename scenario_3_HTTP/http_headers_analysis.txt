@@ -1,0 +1,87 @@
+======================================
+HTTP HEADERS ANALYSIS REPORT
+======================================
+Date: [date]
+
+1. WEBSITE: https://www.cloudflare.com
+======================================
+
+Raw Headers:
+HTTP/2 200
+content-type: text/html; charset=utf-8
+cache-control: no-store
+content-security-policy: default-src 'self'; script-src 'self' ...
+x-frame-options: SAMEORIGIN
+server: cloudflare
+
+Header Analysis:
+
+- Content-Type: text/html; charset=utf-8
+  Specifies the media type of the response. Here it is HTML with UTF-8 encoding.
+
+- Server: cloudflare
+  Identifies the server software handling the request. Cloudflare indicates the
+  request passed through Cloudflare's CDN/reverse proxy.
+
+- Cache-Control: no-store
+  Instructs caches not to store this response. Used for sensitive/dynamic content.
+
+- X-Frame-Options: SAMEORIGIN
+  Prevents the page from being embedded in frames from other origins.
+  Protects against clickjacking attacks.
+
+- Content-Security-Policy: default-src 'self'; script-src ...
+  Restricts which sources the browser may load resources from.
+  Mitigates XSS and data injection attacks.
+
+2. WEBSITE: https://www.google.com
+======================================
+
+Raw Headers:
+HTTP/2 200
+content-type: text/html; charset=ISO-8859-1
+server: gws
+x-frame-options: SAMEORIGIN
+cache-control: private
+
+Header Analysis:
+
+- Content-Type: text/html; charset=ISO-8859-1
+  HTML response with ISO-8859-1 encoding.
+
+- Server: gws
+  "Google Web Server" — Google's internal server software identifier.
+
+- X-Frame-Options: SAMEORIGIN
+  Prevents clickjacking by disallowing cross-origin framing.
+
+- Cache-Control: private
+  Response is specific to the user and should not be stored in shared caches.
+
+3. WEBSITE: https://example.com
+======================================
+
+Raw Headers:
+(no output — curl failed or returned empty)
+
+Note:
+example.com may have returned an empty response or the request failed
+due to network/timeout. Retry with:
+curl -I --max-time 10 https://example.com
+
+Summary Table:
+--------------------------------------------------------------
+Header                  Purpose
+--------------------------------------------------------------
+Content-Type            Media type and encoding of the response
+Server                  Server software / CDN identifier
+Cache-Control           Caching rules for the response
+X-Frame-Options         Clickjacking protection
+Content-Security-Policy Restricts allowed resource sources (XSS mitigation)
+--------------------------------------------------------------
+
+Conclusion:
+HTTP response headers provide security, caching, and identification
+information. Headers such as X-Frame-Options and Content-Security-Policy
+are important security controls. Server and Cache-Control headers help
+with identification and performance tuning.

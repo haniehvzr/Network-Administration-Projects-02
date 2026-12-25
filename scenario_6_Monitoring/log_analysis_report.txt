@@ -1,0 +1,30 @@
+Network Log Analysis Report
+Date: Thu Dec 24 08:07:13 PM +0330 2026
+
+1. Last 10 Network Events:
+2026-12-23T20:59:56.265290+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/apt install vsftpd
+2026-12-23T21:00:04.607933+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/systemctl enable --now vsftpd
+2026-12-23T21:00:40.840786+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/ss -tlnp
+2026-12-23T21:07:07.392300+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/ss -tlnp
+2026-12-23T21:43:33.995324+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/install nginx
+2026-12-23T21:43:46.958811+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_2_FTP ; USER=root ; COMMAND=/usr/bin/apt install nginx
+2026-12-24T19:58:08.469555+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_5_SSH ; USER=root ; COMMAND=/usr/bin/apt install iftop
+2026-12-24T20:05:25.748627+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_6_Monitoring ; USER=root ; COMMAND=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_6_Monitoring/analyze_logs.sh 
+2026-12-24T20:07:13.051769+03:30 vzr sudo: hawni : TTY=/dev/pts/0 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_6_Monitoring ; USER=root ; COMMAND=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_6_Monitoring/analyze_logs.sh 
+2026-12-24T20:07:13.077075+03:30 vzr sudo: root : TTY=/dev/pts/1 ; PWD=/home/hawni/Projects/Daneshkar/HaniehVaziri_network_02/scenario_6_Monitoring ; USER=root ; COMMAND=/usr/bin/cat /var/log/syslog /var/log/kern.log /var/log/auth.log
+
+2. IP Addresses and Their Counts:
+      1 0.0.0.0
+      1 10.0.0.0
+      1 1.1.1.1
+      1 127.0.0.0
+      1 169.254.0.0
+      1 172.16.0.0
+      1 192.168.0.0
+      6 192.168.1.10
+      1 224.0.0.0
+      1 8.8.8.8
+
+3. Suspicious Failed Attempts:
+
+Log analysis completed.

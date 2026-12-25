@@ -1,0 +1,583 @@
+
+==================================================
+PROJECT: HaniehVaziri_network_02
+COMMAND HISTORY
+==================================================
+
+
+##################################################
+0. PROJECT SETUP AND FILE MANAGEMENT
+##################################################
+
+# Navigate to project directory
+cd ~/Projects/Daneshkar/HaniehVaziri_network_02
+
+# Display current directory
+pwd
+
+# List files and directories
+ls -la
+
+# Display directory structure
+tree
+
+# Find project files
+find . -type f
+
+# Check file permissions
+ls -l
+
+# Change script permissions
+chmod +x *.sh
+
+# Run a Bash script
+bash script_name.sh
+
+# Run an executable script
+./script_name.sh
+
+# Display file contents
+cat filename
+
+# Display file contents with line numbers
+nl -ba filename
+
+# Search inside files
+grep -n "pattern" filename
+
+# Check installed command
+command -v curl
+
+
+##################################################
+1. SCENARIO 1 - SSL/TLS AND HTTPS
+##################################################
+
+# Navigate to SSL directory
+cd scenario_1_SSL
+
+# Create certificates directory
+mkdir -p certs
+
+# Navigate to certificates directory
+cd certs
+
+# Generate private key and self-signed certificate
+openssl req -x509 -newkey rsa:2048 -nodes \
+-keyout myapp.key -out myapp.crt -days 365 \
+-subj "/C=IR/ST=Tehran/L=Tehran/O=MyCompany/CN=myapp.local"
+
+# Check private key
+openssl rsa -in myapp.key -check
+
+# Inspect certificate information
+openssl x509 -in myapp.crt -text -noout
+
+# Display certificate dates
+openssl x509 -in myapp.crt -noout -dates
+
+# Display certificate subject and issuer
+openssl x509 -in myapp.crt -noout -subject -issuer
+
+# Return to SSL directory
+cd ..
+
+# Make HTTPS test script executable
+chmod +x test_https.sh
+
+# Run HTTPS tests
+./test_https.sh
+
+# Test HTTPS connection
+curl -I --connect-timeout 5 --max-time 10 https://google.com
+
+# Display detailed HTTPS information
+curl -vI https://google.com
+
+# Inspect SSL certificate chain
+echo | openssl s_client -connect google.com:443 \
+-servername google.com -showcerts
+
+# Display TLS version
+curl -vI https://google.com 2>&1 | \
+grep -E "SSL connection using TLSv"
+
+# Check certificate validity dates
+echo | openssl s_client -connect google.com:443 \
+-servername google.com 2>/dev/null | \
+openssl x509 -noout -dates
+
+# Test local HTTPS server
+curl -k https://localhost:8443
+
+# Run Python HTTPS server
+python3 https_server.py
+
+# Inspect generated HTTPS report
+cat https_test_report.txt
+
+
+##################################################
+2. SCENARIO 2 - FTP AND FILE TRANSFER
+##################################################
+
+# Navigate to FTP directory
+cd ../scenario_2_FTP
+
+# Update package information
+sudo apt update
+
+# Install FTP client
+sudo apt install tnftp
+
+# Install FTP server
+sudo apt install vsftpd
+
+# Check FTP client
+ftp --help
+
+# Check FTP service status
+sudo systemctl status vsftpd
+
+# Start FTP service
+sudo systemctl start vsftpd
+
+# Stop FTP service
+sudo systemctl stop vsftpd
+
+# Enable FTP service at startup
+sudo systemctl enable vsftpd
+
+# Restart FTP service
+sudo systemctl restart vsftpd
+
+# Check FTP configuration
+cat /etc/vsftpd.conf
+
+# Edit FTP configuration
+sudo nano /etc/vsftpd.conf
+
+# Make FTP setup script executable
+chmod +x setup_ftp.sh
+
+# Run FTP setup script
+sudo ./setup_ftp.sh
+
+# Connect to public FTP server
+ftp ftp.ubuntu.com
+
+# FTP commands (inside FTP prompt)
+open ftp.ubuntu.com
+pwd
+ls
+cd ubuntu
+binary
+get FILENAME
+lcd
+put FILENAME
+bye
+
+# Download using wget
+wget ftp://ftp.ubuntu.com/path/to/file
+
+# Download using curl
+curl -O ftp://ftp.ubuntu.com/path/to/file
+
+# Make FTP operations script executable
+chmod +x ftp_operations.sh
+
+# Run FTP operations script
+./ftp_operations.sh
+
+# Run script with server argument
+./ftp_operations.sh ftp.ubuntu.com
+
+# SFTP connection example
+sftp username@192.168.1.100
+
+# Download using SFTP
+get file.txt
+
+# Upload using SFTP
+put file.txt
+
+# Exit SFTP
+exit
+
+# SCP file transfer example
+scp file.txt username@192.168.1.100:/home/username/
+
+
+##################################################
+3. SCENARIO 3 - HTTP AND WEB SERVICES
+##################################################
+
+# Navigate to HTTP directory
+cd ../scenario_3_HTTP
+
+# Start Python HTTP server
+python3 http_server.py
+
+# Test local HTTP server
+curl http://localhost:8080
+
+# Display HTTP response headers
+curl -I http://localhost:8080
+
+# Test GET method
+curl -X GET https://jsonplaceholder.typicode.com/posts/1
+
+# Test POST method
+curl -X POST https://jsonplaceholder.typicode.com/posts \
+-H "Content-Type: application/json" \
+-d '{"title":"test","body":"content","userId":1}'
+
+# Test PUT method
+curl -X PUT https://jsonplaceholder.typicode.com/posts/1 \
+-H "Content-Type: application/json" \
+-d '{"id":1,"title":"updated","body":"updated content","userId":1}'
+
+# Test DELETE method
+curl -X DELETE https://jsonplaceholder.typicode.com/posts/1
+
+# Display response headers
+curl -i https://jsonplaceholder.typicode.com/posts/1
+
+# Display only HTTP status code
+curl -o /dev/null -s -w "%{http_code}\n" \
+https://google.com
+
+# Test 404 response
+curl -i https://jsonplaceholder.typicode.com/invalid
+
+# Analyze GitHub response headers
+curl -I https://github.com
+
+# Analyze Google response headers
+curl -I https://google.com
+
+# Analyze Stack Overflow response headers
+curl -I https://stackoverflow.com
+
+# Check CDN response headers
+curl -I https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js
+
+# Make HTTP test script executable
+chmod +x test_http_methods.sh
+
+# Run HTTP methods test
+./test_http_methods.sh
+
+# Display HTTP report
+cat http_methods_report.txt
+
+# Display HTTP headers analysis
+cat http_headers_analysis.txt
+
+
+##################################################
+4. SCENARIO 4 - DNS AND CDN
+##################################################
+
+# Navigate to DNS directory
+cd ../scenario_4_DNS
+
+# Check DNS resolution
+getent hosts google.com
+
+# Query A record
+dig google.com A
+
+# Query AAAA record
+dig google.com AAAA
+
+# Query CNAME record
+dig www.google.com CNAME
+
+# Query MX record
+dig google.com MX
+
+# Query TXT record
+dig google.com TXT
+
+# Query NS record
+dig google.com NS
+
+# Query SOA record
+dig google.com SOA
+
+# Display only resolved IP addresses
+dig +short google.com
+
+# Display DNS query time
+dig google.com | grep "Query time"
+
+# Measure DNS resolution time
+time dig google.com > /dev/null
+
+# Query GitHub DNS
+dig github.com
+
+# Query Stack Overflow DNS
+dig stackoverflow.com
+
+# Query LinkedIn DNS
+dig linkedin.com
+
+# Display DNS server information
+cat /etc/resolv.conf
+
+# Run DNS analyzer
+chmod +x dns_analyzer.sh
+./dns_analyzer.sh
+
+# Display DNS analysis report
+cat dns_analysis_report.txt
+
+# Inspect CDN headers
+curl -I https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js
+
+# Display sample BIND configuration
+cat named.conf.local
+
+# Display DNS zone file
+cat db.example.local
+
+
+##################################################
+5. SCENARIO 5 - SSH AND REMOTE MANAGEMENT
+##################################################
+
+# Navigate to SSH directory
+cd ../scenario_5_SSH
+
+# Create SSH directory
+mkdir -p ~/.ssh
+
+# Set SSH directory permissions
+chmod 700 ~/.ssh
+
+# Generate RSA 2048-bit SSH key pair
+ssh-keygen -t rsa -b 2048 -f ~/.ssh/mykey -N ""
+
+# Display public key
+cat ~/.ssh/mykey.pub
+
+# Display public key fingerprint
+ssh-keygen -lf ~/.ssh/mykey.pub
+
+# Set private key permissions
+chmod 600 ~/.ssh/mykey
+
+# Set public key permissions
+chmod 644 ~/.ssh/mykey.pub
+
+# Copy public key to remote server
+ssh-copy-id -i ~/.ssh/mykey.pub user@server
+
+# Connect to remote server
+ssh user@server
+
+# Test SSH configuration
+ssh -F ~/.ssh/config -T myserver
+
+# Display SSH configuration
+cat ~/.ssh/config
+
+# Check SSH service status
+sudo systemctl status ssh
+
+# Inspect failed SSH login attempts
+grep "Failed password" /var/log/auth.log
+
+# Inspect SSH authentication logs
+sudo journalctl -u ssh
+
+# Local port forwarding example
+ssh -L 8080:localhost:80 user@server
+
+# Remote port forwarding example
+ssh -R 9000:localhost:3000 user@server
+
+# Dynamic port forwarding example
+ssh -D 1080 user@server
+
+# Check SSH configuration syntax
+sudo sshd -t
+
+
+##################################################
+6. SCENARIO 6 - MONITORING AND LOGGING
+##################################################
+
+# Navigate to Monitoring directory
+cd ../scenario_6_Monitoring
+
+# Display network interfaces
+ip addr
+
+# Display network interfaces in brief
+ip -br addr
+
+# Display network interface statistics
+ip -s link
+
+# Display network traffic statistics
+cat /proc/net/dev
+
+# Install network monitoring tools
+sudo apt install ifstat iftop
+
+# Monitor network bandwidth
+ifstat -i eth0 1 5
+
+# Monitor network traffic
+sudo iftop
+
+# Display active network connections
+ss -ntu
+
+# Count active connections
+ss -ntu | wc -l
+
+# Display listening ports
+ss -tuln
+
+# Display routing table
+ip route
+
+# Display DNS configuration
+cat /etc/resolv.conf
+
+# Display system log files
+ls -lh /var/log/syslog /var/log/kern.log /var/log/auth.log
+
+# Display latest system log entries
+tail -n 10 /var/log/syslog
+
+# Extract IP addresses from authentication logs
+grep -Eo '([0-9]{1,3}\.){3}[0-9]{1,3}' \
+/var/log/auth.log | sort | uniq -c
+
+# Search for failed login attempts
+grep "Failed password" /var/log/auth.log
+
+# Display latest kernel messages
+dmesg | tail -n 20
+
+# Run network monitoring script
+chmod +x network_monitor.sh
+./network_monitor.sh
+
+# Display monitoring log
+cat monitoring_log.txt
+
+# Run log analysis script
+chmod +x analyze_logs.sh
+sudo ./analyze_logs.sh
+
+# Display log analysis report
+cat log_analysis_report.txt
+
+# Run monitoring dashboard
+chmod +x dashboard.sh
+./dashboard.sh
+
+
+##################################################
+7. SCENARIO 7 - NETWORK TROUBLESHOOTING
+##################################################
+
+# Navigate to Troubleshooting directory
+cd ../scenario_7_Troubleshooting
+
+# Check network connectivity
+ping -c 4 google.com
+
+# Check connectivity using IP address
+ping -c 4 8.8.8.8
+
+# Check DNS resolution
+getent hosts example.com
+
+# Check routing table
+ip route
+
+# Display network interfaces
+ip addr
+
+# Display MTU information
+ip link show | grep mtu
+
+# Test MTU size
+ping -M do -s 1472 8.8.8.8
+
+# Test latency
+ping -c 10 8.8.8.8
+
+# Test another external server
+ping -c 10 1.1.1.1
+
+# Measure DNS resolution time
+time dig google.com
+
+# Test HTTP connectivity
+curl -I --connect-timeout 5 --max-time 10 https://example.com
+
+# Test port 22 connectivity
+nc -zv -w 5 server 22
+
+# Test SSH connection timeout
+timeout 5 ssh user@server
+
+# Test port connectivity using telnet
+telnet server 22
+
+# Run slow network diagnosis script
+chmod +x diagnose_slow_network.sh
+./diagnose_slow_network.sh
+
+# Display network performance report
+cat network_performance_diagnosis.txt
+
+# Run timeout simulation script
+chmod +x timeout_test.sh
+./timeout_test.sh
+
+# Display troubleshooting documentation
+cat troubleshoot_website.md
+cat timeout_troubleshooting.md
+
+
+##################################################
+8. FINAL PROJECT CHECK AND ARCHIVING
+##################################################
+
+# Return to project root
+cd ~/Projects/Daneshkar/HaniehVaziri_network_02
+
+# Display complete directory structure
+tree
+
+# Find all files
+find . -type f
+
+# Check script permissions
+find . -type f -name "*.sh" -exec ls -l {} \;
+
+# Check shell scripts syntax
+find . -type f -name "*.sh" -exec bash -n {} \;
+
+# Check project size
+du -sh .
+
+# Create compressed project archive
+cd ~/Projects/Daneshkar
+
+zip -r HaniehVaziri_network_02.zip HaniehVaziri_network_02/
+
+# Check archive
+ls -lh HaniehVaziri_network_02.zip
+
+# List archive contents
+unzip -l HaniehVaziri_network_02.zip

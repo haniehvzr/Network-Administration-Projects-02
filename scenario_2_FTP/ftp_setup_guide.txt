@@ -1,0 +1,67 @@
+FTP Server Setup Guide
+======================
+
+1. Project Description
+----------------------
+This project automates the installation and basic configuration of the vsftpd FTP server on Ubuntu.
+
+2. Project Files
+----------------
+setup_ftp.sh:
+Bash script for installing and configuring the FTP server.
+
+vsftpd.conf:
+Sample configuration file for anonymous and local user access.
+
+ftp_setup_guide.txt:
+Installation instructions and service management commands.
+
+3. Requirements
+---------------
+- Ubuntu Linux
+- Root or sudo privileges
+- Internet connection for package installation
+
+4. Installation and Execution
+-----------------------------
+Make the script executable:
+
+chmod +x setup_ftp.sh
+
+Run the script:
+
+sudo ./setup_ftp.sh
+
+5. FTP Configuration
+--------------------
+Anonymous access:
+Anonymous users can download public files from /srv/ftp/pub.
+
+Local user access:
+A dedicated FTP user is created during setup.
+
+Anonymous upload is disabled.
+
+6. Service Management
+---------------------
+Start:
+sudo systemctl start vsftpd
+
+Stop:
+sudo systemctl stop vsftpd
+
+Restart:
+sudo systemctl restart vsftpd
+
+Status:
+sudo systemctl status vsftpd
+
+Enable at startup:
+sudo systemctl enable vsftpd
+
+7. Security Notes
+-----------------
+- Anonymous upload is disabled.
+- FTP does not encrypt usernames and passwords.
+- This configuration is intended for a local testing environment.
+- Use SFTP or FTPS for secure file transfers.

@@ -1,0 +1,112 @@
+OPENSSL CERTIFICATE GENERATION AND VALIDATION
+================================================
+
+OVERVIEW
+------------------------------------------------
+
+This directory contains the SSL/TLS certificate and private key generated using OpenSSL. The certificate is self-signed and intended for development and testing environments.
+
+
+1. CERTIFICATE GENERATION
+------------------------------------------------
+
+Command:
+
+openssl req -x509 -newkey rsa:2048 -nodes 
+-keyout myapp.key -out myapp.crt -days 365 
+-subj "/C=IR/ST=Fars/L=Shiraz/O=Hawni/CN=haniehvaz.ir"
+
+Description:
+
+Generates a new 2048-bit RSA private key and a self-signed X.509 certificate.
+
+Command Options:
+
+- req: Manages certificate requests.
+- -x509: Generates a self-signed X.509 certificate.
+- -newkey rsa:2048: Creates a new 2048-bit RSA key pair.
+- -nodes: Generates an unencrypted private key.
+- -keyout: Specifies the private key output file.
+- -out: Specifies the certificate output file.
+- -days 365: Sets the certificate validity period to 365 days.
+- -subj: Defines the certificate subject information.
+
+Subject Information:
+
+- C: Country (Iran)
+- ST: State (Fars)
+- L: Locality (Shiraz)
+- O: Organization (Hawni)
+- CN: Common Name (myapp.local)
+
+
+2. CERTIFICATE INSPECTION
+------------------------------------------------
+
+Command:
+
+openssl x509 -in myapp.crt -text -noout
+
+Description:
+
+Displays the certificate details in a human-readable format.
+
+Information Includes:
+
+- Subject and Issuer
+- Certificate Validity Period
+- Public Key Information
+- Signature Algorithm
+- Serial Number
+- X.509 Extensions
+
+
+3. PRIVATE KEY VALIDATION
+------------------------------------------------
+
+Command:
+
+openssl rsa -in myapp.key -check
+
+Description:
+
+Checks the mathematical consistency and structural integrity of the RSA private key.
+
+Expected Output:
+
+RSA key ok
+
+A successful result indicates that the RSA private key is structurally valid.
+
+
+4. GENERATED FILES
+------------------------------------------------
+
+myapp.key
+Contains the RSA private key. It must be stored securely and must never be exposed publicly.
+
+myapp.crt
+Contains the self-signed X.509 certificate, including the public key and certificate information.
+
+
+5. SECURITY CONSIDERATIONS
+------------------------------------------------
+
+- The private key must remain confidential.
+- Private keys must not be committed to public repositories.
+- The certificate is self-signed and is not automatically trusted by browsers.
+- This configuration is intended for development, testing, and laboratory environments.
+- Production environments should use certificates issued by a trusted Certificate Authority (CA).
+
+
+6. DIRECTORY STRUCTURE
+------------------------------------------------
+
+certs/
+|
+|-- myapp.key
+|-- myapp.crt
+
+
+END OF DOCUMENTATION
+================================================

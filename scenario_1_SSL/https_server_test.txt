@@ -1,0 +1,166 @@
+==================================================
+LOCAL HTTPS SERVER TEST RESULTS
+==================================================
+
+TEST 1: HTTPS GET REQUEST
+--------------------------------------------------
+
+Command:
+curl -k https://localhost:8443
+
+Output:
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Directory listing for /</title>
+</head>
+<body>
+<h1>Directory listing for /</h1>
+<hr>
+<ul>
+<li><a href="certs/">certs/</a></li>
+<li><a href="https_server.py">https_server.py</a></li>
+<li><a href="https_test_report.txt">https_test_report.txt</a></li>
+<li><a href="ssl_generation.txt">ssl_generation.txt</a></li>
+<li><a href="test_https.sh">test_https.sh</a></li>
+</ul>
+<hr>
+</body>
+</html>
+
+Result:
+- HTTPS connection was successful.
+- The server returned the directory listing.
+- HTTP response status: 200 OK.
+- The -k option allowed the connection without verifying the self-signed certificate.
+
+
+TEST 2: DETAILED HTTPS CONNECTION AND TLS HANDSHAKE
+--------------------------------------------------
+
+Command:
+curl -kv https://localhost:8443
+
+Output:
+* Host localhost:8443 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+* Trying [::1]:8443...
+* connect to ::1 port 8443 from ::1 port 60848 failed: Connection refused
+* Trying 127.0.0.1:8443...
+* Connected to localhost (127.0.0.1) port 8443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+* TLSv1.3 (OUT), TLS change cipher spec (1):
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / RSASSA-PSS
+* ALPN: server did not agree on a protocol. Uses default.
+* Server certificate:
+* subject: C=IR; ST=Fars; L=Shiraz; O=Hawni; CN=haniehvaz.ir
+* start date: Dec 19 14:42:15 2026 GMT
+* expire date: Dec 19 14:42:15 2027 GMT
+* issuer: C=IR; ST=Fars; L=Shiraz; O=Hawni; CN=haniehvaz.ir
+* SSL certificate verify result: self-signed certificate (18), continuing anyway.
+* Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: localhost:8443
+> User-Agent: curl/8.5.0
+> Accept: */*
+>
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+* old SSL session ID is stale, removing
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Server: SimpleHTTP/0.6 Python/3.12.3
+< Date: Wed, 23 Dec 2026 14:24:19 GMT
+< Content-type: text/html; charset=utf-8
+< Content-Length: 458
+<
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Directory listing for /</title>
+</head>
+<body>
+<h1>Directory listing for /</h1>
+<hr>
+<ul>
+<li><a href="certs/">certs/</a></li>
+<li><a href="https_server.py">https_server.py</a></li>
+<li><a href="https_test_report.txt">https_test_report.txt</a></li>
+<li><a href="ssl_generation.txt">ssl_generation.txt</a></li>
+<li><a href="test_https.sh">test_https.sh</a></li>
+</ul>
+<hr>
+</body>
+</html>
+* Closing connection
+* TLSv1.3 (OUT), TLS alert, close notify (256):
+
+
+RESULT AND ANALYSIS
+--------------------------------------------------
+
+Connection:
+Successfully connected to the local HTTPS server at 127.0.0.1:8443.
+
+TLS Version:
+TLS 1.3
+
+Cipher Suite:
+TLS_AES_256_GCM_SHA384
+
+Key Exchange:
+X25519
+
+Certificate Type:
+Self-signed X.509 certificate
+
+Public Key:
+RSA 2048-bit
+
+Certificate Signature Algorithm:
+SHA256 with RSA Encryption
+
+Certificate Subject:
+CN=haniehvaz.ir
+
+Certificate Issuer:
+CN=haniehvaz.ir
+
+Certificate Validity:
+December 19, 2026 - December 19, 2027
+
+HTTP Method:
+GET
+
+HTTP Status Code:
+200 OK
+
+Server:
+Python 3.12.3 SimpleHTTPServer
+
+
+CONCLUSION
+--------------------------------------------------
+
+The local HTTPS server successfully established an encrypted connection using TLS 1.3.
+
+The server presented its self-signed certificate, completed the TLS handshake, and returned an HTTP 200 OK response containing the directory listing.
+
+
+NOTE
+--------------------------------------------------
+
+The -k option disables certificate verification. Therefore, the successful connection confirms that HTTPS communication works, but does not establish that the certificate is trusted.
+
+The IPv6 connection attempt failed, but curl successfully connected through IPv4. Therefore, the overall test was successful.

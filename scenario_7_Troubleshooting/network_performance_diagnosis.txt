@@ -1,0 +1,30 @@
+Network Performance Diagnosis Report
+Date: Fri Dec 25 09:04:55 PM +0330 2026
+
+1. Latency and Packet Loss Tests
+
+Testing: 8.8.8.8
+10 packets transmitted, 10 received, 0% packet loss, time 9010ms
+rtt min/avg/max/mdev = 67.661/80.022/128.934/19.081 ms
+
+Testing: 1.1.1.1
+10 packets transmitted, 10 received, 0% packet loss, time 9009ms
+rtt min/avg/max/mdev = 21.699/22.967/25.562/1.192 ms
+
+Testing: google.com
+10 packets transmitted, 10 received, 0% packet loss, time 9008ms
+rtt min/avg/max/mdev = 95.454/97.943/112.780/5.021 ms
+
+2. DNS Resolution Time
+DNS Query Time: 0 ms
+
+3. MTU Check
+Interface: wlx90de8025a913
+Interface MTU: 1500
+MTU Test: Failed (ICMP works but large packets blocked — possible MTU issue)
+
+4. Possible Network Bottlenecks
+- No packet loss detected on tested servers.
+- Check MTU test result for possible packet size problems.
+
+Diagnosis completed.

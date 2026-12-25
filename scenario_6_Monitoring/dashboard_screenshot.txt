@@ -1,0 +1,24 @@
+NETWORK MONITORING DASHBOARD
+
+The dashboard displays network information in the terminal.
+
+1. Network Interfaces and IPs:
+   Displays network interface names, their status and IP addresses.
+
+2. Active Connections:
+   Shows the number of active TCP and UDP connections.
+
+3. Open Ports:
+   Displays listening TCP and UDP ports.
+
+4. DNS Servers:
+   Shows the configured DNS servers.
+
+5. Latest 5 Log Entries:
+   Displays the latest five lines from the system log file.
+
+Refresh:
+   The dashboard updates automatically every 10 seconds.
+
+Exit:
+   Press Ctrl+C to stop the dashboard.
